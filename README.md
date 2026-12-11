@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hey, I'm Boris 👋
 
-<!--
-**BvHand487/BvHand487** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Informatics student interested in technology, math and understanding how things work under the hood. Always eager to learn something new.
 
-Here are some ideas to get you started:
+### 🚀 Interests
+- 🧮 Math & Theoretical CS - ```Data Structures & Algorithms | Discrete Math | Theory of Computation```
+- ⚙️ Systems & Engineering - ```Operating systems | Embedded Systems | Hardware```
+- 🤖 Artificial Intelligence - ```Machine Learning | AI Agents | Frontier AI```
+- 🎮 Games & Graphics - ```Game Development | Game Engines | 3D Modeling | Rendering```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+- 💬 **Languages**:
+  - Proficient in: ```C/C++, Python, JS/TS```
+  - Experienced in: ```Rust, C#, Java, Go, Lua, SQL```
+- 🔧 **Tools**:
+  - ```Git, Docker, Linux, Unity, Godot, Blender, Spring, MongoDB, React```
+
+

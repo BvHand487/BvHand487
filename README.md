@@ -1,5 +1,3 @@
-## Hey, I'm Boris 👋
-
 I'm an Informatics student interested in tech, math and understanding how things work under the hood. Always eager to learn something new.
 
 ### 🚀 Interests
